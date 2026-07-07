@@ -115,19 +115,64 @@ Unlike traditional journaling applications, AuroraMind provides context-aware AI
 ```
 
 
-# ⚙ Technology Stack
+# 📦 Requirements
 
-| Category | Technologies |
-|-----------|--------------|
-| Language | Python |
-| Frontend | Streamlit |
-| Backend | FastAPI |
-| AI Model | Google Gemini |
-| Authentication | Google OAuth 2.0 |
-| Database | SQLite |
-| Data Visualization | Plotly |
-| API Communication | HTTPX |
-| Configuration | Python Dotenv |
+AuroraMind requires **Python 3.10+** (Python 3.11 recommended) and the following core libraries:
+
+| Package | Purpose |
+|---------|----------|
+| FastAPI | Backend REST API framework |
+| Uvicorn | ASGI server for FastAPI |
+| Streamlit | Interactive frontend interface |
+| Google Gemini AI | AI-powered wellness assistant |
+| Google Auth | Google OAuth authentication |
+| HTTPX | Backend API communication |
+| Requests | HTTP client support |
+| Plotly | Interactive analytics & charts |
+| SQLite | Local data storage |
+| Python Dotenv | Environment variable management |
+| Pydantic | Data validation and request models |
+
+### Core Dependencies
+
+```text
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+streamlit>=1.59.0
+google-genai>=1.0.0
+google-auth>=2.35.0
+httpx>=0.28.0
+requests>=2.32.0
+plotly>=5.24.0
+python-dotenv>=1.0.1
+pydantic>=2.10.0
+pydantic-settings>=2.6.0
+```
+
+### Optional Dependencies (Future Enhancements)
+
+If enabling Retrieval-Augmented Generation (RAG):
+
+```text
+scikit-learn>=1.5.0
+sentence-transformers>=3.0.0
+chromadb>=0.5.0
+langchain>=0.3.0
+langchain-core>=0.3.0
+```
+
+> **Tip:** For an exact environment matching your development setup, generate a pinned dependency file using:
+
+```bash
+pip freeze > requirements.txt
+```
+
+or automatically infer dependencies from your project:
+
+```bash
+pip install pipreqs
+pipreqs . --force
+```
 
 ---
 
